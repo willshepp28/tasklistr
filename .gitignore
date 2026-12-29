@@ -1,0 +1,13 @@
+# Operating system
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Rails credential keys
+/api/config/credentials/*.key
+
+# Editor settings
+.idea/
